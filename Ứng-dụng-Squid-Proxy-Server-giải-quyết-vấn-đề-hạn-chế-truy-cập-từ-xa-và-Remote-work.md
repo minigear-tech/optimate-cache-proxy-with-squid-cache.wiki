@@ -11,7 +11,7 @@ Tuy nhiên hệ thống mà mình đang làm việc có thể mô tả như hìn
 
 &rarr;  Khi làm việc từ xa trên PC-Home, các tính năng login, và các yêu cầu khác đòi hỏi xác thực người dùng đều không thực hiện được 
 ## Đưa ra giải pháp
-Suy nghĩ 1 hồi thì mình quyết định biến PC-B trở thành 1 proxy server. Lúc này thì mọi request từ PC-HOME đến PC-C và dữ liệu trả về từ PC-C đến PC-HOME đều được thông qua PC-B
+Suy nghĩ 1 hồi thì mình quyết định biến PC-B trở thành 1 proxy server. Lúc này thì mọi request từ PC-HOME đến PC-C và dữ liệu trả về đều được PC-B đảm nhiệm.
 
 ![](https://raw.githubusercontent.com/minigear-tech/optimate-cache-proxy-with-squid-cache/master/proxy-problem-solving-with-squid-Solution.png)
 
