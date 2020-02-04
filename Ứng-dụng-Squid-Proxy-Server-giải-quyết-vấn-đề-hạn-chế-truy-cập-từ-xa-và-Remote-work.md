@@ -24,6 +24,6 @@ Lúc này, vì hệ thống vốn đã sử dụng nginx nên mình sử dụng 
 
 Tuy nhiên, mình được một người bạn giới thiệu về Squid Proxy Service và nó thực sự khá là hay nên bây giờ mình sẽ dựng một lab tương tự bài toán trên để ứng dụng.
 
-## Giới thiệu squid
-## Thực thi
-## Kết luận 
+## Giới thiệu Squid Proxy 
+## Mô hình Lab
+## Triển khai và kết luận                      
